@@ -1,0 +1,28 @@
+#function for volume of a cylinder
+#pi r2 h
+import math
+radius = int(input("Enter the radius: "))
+height = int(input("Enter the height: "))
+
+def volume_cylinder(radius, height):
+    volume = math.pi * math.pow(radius,2)*height
+    #round off to 2decimal places
+    rounded_volume = round(volume, 2)# 
+    return rounded_volume# to return at 2 decimal places how do i do it with return statement? you can use the round() function to round the volume to 2 decimal places before returning it. Here is how you can do it:
+print(volume_cylinder(radius,height))
+
+
+#function for grading system
+marks = int(input("Enter your marks: "))
+def grade(marks):
+    if marks >= 70:
+        return "You got grade A"
+    elif marks >= 60:
+        return "You got grade B"
+    elif marks >= 50:
+        return "You got grade C"
+    elif marks >= 40:
+        return "You got a grade D"
+    else:
+        return "You got a Fail"
+print(grade(marks))
